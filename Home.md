@@ -6,7 +6,7 @@
 > `python scripts/ems-dx.py`
 
 2）终端会显示输入文件路径，与输出文件夹路径。完成分类后，数据可在输出路径中找到。\
-![p1.png](https://github.com/GaoXieQing/ems120/images/p1.png)
+![p1.png](https://github.com/GaoXieQing/ems120/blob/main/images/p1.png?raw=true)
 
 ### ems-map
 该脚本可以通过急救数据的现场地址，对急救数据进行地理编码，其中调用了百度地图地理编码API， 需要在[百度地图开放平台](https://lbsyun.baidu.com)申请密钥。
@@ -16,7 +16,7 @@
 > `python scripts/ems-map.py`
 
 2）终端会显示输入文件路径，以及你的百度API密钥。完成地理编码后，数据可在输出路径中找到。\
-![p2.png](https://github.com/GaoXieQing/ems120/images/p2.png)
+![p2.png](https://github.com/GaoXieQing/ems120/blob/main/images/p2.png?raw=true)
 
 注意：百度地图API一个密钥地理编码上限为5000个/天，数据量过大时需要多个密钥，也可以[在此](https://lbsyun.baidu.com/cashier/quota)购买升级服务。
 
