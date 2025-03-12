@@ -1,0 +1,22 @@
+### ems-dx:
+该脚本可以用于对急救数据进行分类，根据急救对象的性别、年龄、主诉、现病史、初步诊断、补充诊断与呼救原因，将其分为25种急救原因与疾病。
+
+1）打开终端或cmd，从电脑命令行进入到项目所在路径，可通过以下命令实现：
+>`cd ems120`\
+> `python scripts/ems-dx.py`
+
+2）终端会显示输入文件路径，与输出文件夹路径。完成分类后，数据可在输出路径中找到。\
+![p1.png](https://github.com/GaoXieQing/ems120/images/p1.png)
+
+### ems-map
+该脚本可以通过急救数据的现场地址，对急救数据进行地理编码，其中调用了百度地图地理编码API， 需要在[百度地图开放平台](https://lbsyun.baidu.com)申请密钥。
+
+1）打开终端或cmd，从电脑命令行进入项目所在路径，可通过以下命令实现：
+>`cd ems120`\
+> `python scripts/ems-map.py`
+
+2）终端会显示输入文件路径，以及你的百度API密钥。完成地理编码后，数据可在输出路径中找到。\
+![p2.png](https://github.com/GaoXieQing/ems120/images/p2.png)
+
+注意：百度地图API一个密钥地理编码上限为5000个/天，数据量过大时需要多个密钥，也可以[在此](https://lbsyun.baidu.com/cashier/quota)购买升级服务。
+
